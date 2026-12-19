@@ -1,0 +1,17 @@
+﻿node_modules/
+frontend/node_modules/
+backend/node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Application data and temporary files
+backend/users.csv
+backend/analysis_history.csv
+backend/.~lock.analysis_history.csv#
+
+# Large trained model (we will handle separately)
+backend/models/model_densenet169.h5

@@ -1,0 +1,75 @@
+.image-upload {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+
+.upload-area {
+  border: 2px dashed #007bff;
+  border-radius: 12px;
+  padding: 2rem;
+  background: #f9f9f9;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.upload-area:hover {
+  background: #eef5ff;
+  border-color: #0056b3;
+}
+
+.upload-area p {
+  margin: 0.5rem 0;
+}
+
+.subtext {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.preview-area {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.preview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.file-info p {
+  font-weight: 500;
+  margin: 0;
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: #d9534f;
+  cursor: pointer;
+}
+
+.image-preview img {
+  margin-top: 1rem;
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.analyze-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  margin-top: 1.5rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.analyze-btn:hover {
+  background: #0056b3;
+}

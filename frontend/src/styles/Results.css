@@ -1,0 +1,190 @@
+/* --- Main Layout and Container --- */
+
+.results-container {
+    /* Sets up a two-column layout for the main content */
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two equal columns */
+    gap: 25px; /* Spacing between grid items */
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Header Styling */
+.results-header {
+    grid-column: 1 / -1; /* Spans across both columns */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+.results-header h2 {
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+
+.btn-reset {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s;
+}
+
+.btn-reset:hover {
+    background-color: #45a049;
+}
+
+/* --- Card Styles (Base) --- */
+
+.results-card {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.results-card h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 1px dashed #ccc;
+    color: #333;
+}
+
+/* --- Specific Card Styles --- */
+
+/* Main Result Card (Spans one column, centered icon/text) */
+.main-result {
+    grid-column: 1 / span 1; /* Place in the first column */
+    display: flex;
+    align-items: center;
+    background-color: #e0f7fa; /* Light background for primary info */
+    border: 1px solid #00bcd4;
+}
+
+.result-icon {
+    padding-right: 15px;
+}
+
+.result-info {
+    flex-grow: 1;
+}
+
+.result-info .condition {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #333;
+    margin: 5px 0;
+}
+
+.result-info .confidence strong {
+    color: #00bcd4;
+    font-size: 1.1rem;
+}
+
+/* Recommendation Card (Spans one column) */
+.recommendation {
+    grid-column: 1 / span 2; /* Place in the second column */
+}
+
+.disclaimer {
+    margin-top: 20px;
+    padding: 10px;
+    border-left: 4px solid #f44336;
+    background-color: #fff0f0;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+/* Probabilities Card (Spans both columns for visual space) */
+.probabilities {
+    grid-column: 1 / -1; /* Spans across both columns */
+}
+
+/* Metadata Card */
+.metadata {
+    grid-column: 1 / span 2;
+}
+
+.metadata ul {
+    list-style: none;
+    padding: 0;
+}
+
+.metadata li {
+    padding: 5px 0;
+    border-bottom: 1px dotted #ddd;
+}
+
+.metadata li strong {
+    font-weight: 700;
+}
+
+/* Severity Info Card */
+.severity-info {
+    grid-column: 1 / span 2;
+}
+
+.severity-info .severity-level {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.severity-info .severity-desc {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.4;
+}
+
+
+/* --- Probability Bar Styling --- */
+
+.prob-bar {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 0.95rem;
+}
+
+.prob-bar span:first-child {
+    /* Class Name (e.g., Mild, Severe) */
+    width: 150px;
+    font-weight: 500;
+    color: #333;
+}
+
+.bar-container {
+    flex-grow: 1;
+    height: 12px;
+    background-color: #eee;
+    border-radius: 6px;
+    margin: 0 15px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    height: 100%;
+    border-radius: 6px;
+    transition: width 0.6s ease-out; /* Smooth animation */
+}
+
+.prob-bar span:last-child {
+    /* Percentage value */
+    width: 60px;
+    text-align: right;
+    font-weight: 600;
+    color: #00bcd4;
+}
+
+

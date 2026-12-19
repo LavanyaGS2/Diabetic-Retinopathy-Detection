@@ -1,0 +1,73 @@
+/* --- Base Header Styling --- */
+.header {
+    /* Retain original look */
+    background: linear-gradient(135deg, #0052cc, #007bff);
+    color: white;
+    padding: 1rem 0; /* Slightly reduced padding */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    
+    /* 💡 NEW: Enable flex for alignment across the header */
+    display: flex;
+    justify-content: space-between; /* Pushes content and user info to opposite ends */
+    align-items: center;
+    padding-left: 20px; /* Add padding to the left edge */
+    padding-right: 20px; /* Add padding to the right edge */
+}
+
+/* --- Header Title and Icon (Left Side) --- */
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Ensure content starts on the left */
+    gap: 1rem;
+}
+
+.header-icon {
+    color: #fff;
+}
+
+.header-text h1 {
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+.header-text p {
+    font-size: 1rem;
+    opacity: 0.9;
+    margin: 0.2rem 0 0 0;
+}
+
+/* --- User Info/Logout Container (Right Side) --- */
+.user-info-status {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Spacing between welcome message and button */
+    
+    /* 💡 Ensure it doesn't compress the main title content */
+    flex-shrink: 0; 
+}
+
+.welcome-message {
+    color: #e0f7fa; /* Light color for contrast */
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* --- Logout Button Styling --- */
+.logout-btn {
+    background-color: #ff3333; /* A strong red */
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.logout-btn:hover {
+    background-color: #cc0000; /* Darker red on hover */
+    transform: translateY(-1px);
+}
